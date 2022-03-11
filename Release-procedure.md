@@ -1,0 +1,16 @@
+This wiki contains notes on how to release new versions of twoaxistracking.
+
+
+**Step 1.** Finalize pull request:
+  * Update the whatsnew file
+    * Add/edit release date and version in the 
+    * Check that all mentioned links and references render correctly
+  * Update version number in setup.cfg
+
+**Step 2.** Make release tag to upload to PyPI
+  * Create a git tag e.g., `v0.2.1`. The title is the version name and has to start with "v" for the workflow to be activated.
+  * The description of the tag should be a link to the whatsnew file for the specific release, e.g., 
+https://twoaxistracking.readthedocs.io/en/v0.2.0/whatsnew.html
+  * Once the tag has been made, GitHub actions will build the package and push it to PyPI.
+  * Check that the action was successfully completed
+
