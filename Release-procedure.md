@@ -1,4 +1,4 @@
-This wiki contains notes on how to release new versions of twoaxistracking.
+This wiki contains notes on how to release a new version of the twoaxistracking package.
 
 
 **Step 1.** Finalize pull request:
@@ -6,6 +6,7 @@ This wiki contains notes on how to release new versions of twoaxistracking.
     * Add/edit release date and version
     * Check that all links and references render correctly
   * Update version number in setup.cfg
+  * Merge the pull request
 
 **Step 2.** Make release tag to upload the new version to PyPI
   * Create a git tag e.g., `v0.2.1`. The title is the version name and has to start with "v" for the workflow to be activated.
